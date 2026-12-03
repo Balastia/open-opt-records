@@ -1,0 +1,13 @@
+{
+  "node_id": 24,
+  "instance_slug": "packomania-csq-n250",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "0.031250000000000000000000000000000000000000000000000",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-03T15:01:47Z",
+  "license": null,
+  "provenance": "Generated baseline: square lattice (no archived layout)"
+}
