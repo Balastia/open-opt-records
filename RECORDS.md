@@ -1,0 +1,19 @@
+# Champions actuels
+
+| Instance | Nœud | Score exact | Auteur |
+| --- | --- | --- | --- |
+| packomania-csq-n35 | [#1](packomania-csq-n35/node_0001/) | `0.083333333333333259318465024989563971757888793945312` | @baseline |
+| packlib-2d-train-01 | [#2](packlib-2d-train-01/node_0002/) | `7` | @baseline |
+| packomania-csq-n45 | [#3](packomania-csq-n45/node_0003/) | `0.071428571428571396850770724995527416467666625976562` | @baseline |
+| packlib-2d-train-04 | [#5](packlib-2d-train-04/node_0005/) | `6` | @baseline |
+| packomania-csq-n55 | [#7](packomania-csq-n55/node_0007/) | `0.067720684558565845364577805312278196908848146537015` | @baseline |
+| packomania-csq-n70 | [#9](packomania-csq-n70/node_0009/) | `0.058823529411764653385092470779920730421548644792120` | @baseline |
+| packlib-2d-train-08 | [#10](packlib-2d-train-08/node_0010/) | `7` | @baseline |
+| packomania-csq-n100 | [#11](packomania-csq-n100/node_0011/) | `0.049999999999999988897769753748434595763683319091796` | @baseline |
+| packomania-csq-n150 | [#13](packomania-csq-n150/node_0013/) | `0.040788589460030582456112731330004547852437958686250` | @baseline |
+| packlib-2d-train-11 | [#15](packlib-2d-train-11/node_0015/) | `6` | @baseline |
+| packomania-csq-n200 | [#17](packomania-csq-n200/node_0017/) | `0.035738840705712537904048531345324590802192687988281` | @baseline |
+| packomania-csq-n300 | [#19](packomania-csq-n300/node_0019/) | `0.030141440636611334835195208813923373965004239060382` | @baseline |
+| packomania-csq-n20 | [#21](packomania-csq-n20/node_0021/) | `0.11111111111111107483852567967580953889358574484967` | @baseline |
+| packomania-csq-n30 | [#23](packomania-csq-n30/node_0023/) | `0.090909090909090828347416390897706151008605957031250` | @baseline |
+| packomania-csq-n250 | [#25](packomania-csq-n250/node_0025/) | `0.032258064516129003607147751608863472938537597656250` | @baseline |
