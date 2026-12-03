@@ -1,0 +1,15 @@
+{
+  "node_id": 7,
+  "instance_slug": "packomania-csq-n55",
+  "author": "baseline",
+  "parent_id": 6,
+  "lineage": [
+    6
+  ],
+  "score_exact": "0.067720684558565845364577805312278196908848146537015",
+  "gain_vs_parent_pct": 0.08745864249025763,
+  "method_tag": "billiard_relaxation",
+  "created_at": "2026-12-03T15:01:46Z",
+  "license": null,
+  "provenance": "Packomania crash-test: run-c-20261203T083613Z/best.svg, panel 2"
+}
