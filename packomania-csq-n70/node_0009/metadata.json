@@ -1,0 +1,15 @@
+{
+  "node_id": 9,
+  "instance_slug": "packomania-csq-n70",
+  "author": "baseline",
+  "parent_id": 8,
+  "lineage": [
+    8
+  ],
+  "score_exact": "0.058823529411764653385092470779920730421548644792120",
+  "gain_vs_parent_pct": 5.882352941176435,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-03T15:01:46Z",
+  "license": null,
+  "provenance": "Generated seed: staggered lattice search"
+}
