@@ -1,0 +1,15 @@
+{
+  "node_id": 26,
+  "instance_slug": "packomania-csq-n35",
+  "author": "guillaume-ottolini",
+  "parent_id": 1,
+  "lineage": [
+    1
+  ],
+  "score_exact": "0.083798877241335318535556394771283883196148657427922",
+  "gain_vs_parent_pct": 0.5586526896024716,
+  "method_tag": "billiard_relaxation",
+  "created_at": "2026-12-03T16:17:01Z",
+  "license": "MIT",
+  "provenance": null
+}
