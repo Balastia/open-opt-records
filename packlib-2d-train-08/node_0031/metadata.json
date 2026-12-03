@@ -1,0 +1,13 @@
+{
+  "node_id": 31,
+  "instance_slug": "packlib-2d-train-08",
+  "author": "guillaume-ottolini",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "6",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-03T20:25:24Z",
+  "license": "MIT",
+  "provenance": null
+}
