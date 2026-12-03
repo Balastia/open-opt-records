@@ -1,0 +1,16 @@
+{
+  "node_id": 29,
+  "instance_slug": "packomania-csq-n55",
+  "author": "guillaume-ottolini",
+  "parent_id": 7,
+  "lineage": [
+    7,
+    6
+  ],
+  "score_exact": "0.067995491015115927524448125041089951992034912109375",
+  "gain_vs_parent_pct": 0.40579397320242017,
+  "method_tag": "gradient_lbfgs",
+  "created_at": "2026-12-03T20:23:15Z",
+  "license": "MIT",
+  "provenance": null
+}

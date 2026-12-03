@@ -6,7 +6,7 @@
 | packlib-2d-train-01 | [#28](packlib-2d-train-01/node_0028/) | `6` | @guillaume-ottolini |
 | packomania-csq-n45 | [#27](packomania-csq-n45/node_0027/) | `0.074727343686602016736717877475288354708970610235747` | @guillaume-ottolini |
 | packlib-2d-train-04 | [#5](packlib-2d-train-04/node_0005/) | `6` | @baseline |
-| packomania-csq-n55 | [#7](packomania-csq-n55/node_0007/) | `0.067720684558565845364577805312278196908848146537015` | @baseline |
+| packomania-csq-n55 | [#29](packomania-csq-n55/node_0029/) | `0.067995491015115927524448125041089951992034912109375` | @guillaume-ottolini |
 | packomania-csq-n70 | [#9](packomania-csq-n70/node_0009/) | `0.058823529411764653385092470779920730421548644792120` | @baseline |
 | packlib-2d-train-08 | [#10](packlib-2d-train-08/node_0010/) | `7` | @baseline |
 | packomania-csq-n100 | [#11](packomania-csq-n100/node_0011/) | `0.049999999999999988897769753748434595763683319091796` | @baseline |
