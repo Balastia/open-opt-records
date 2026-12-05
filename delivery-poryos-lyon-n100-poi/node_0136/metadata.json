@@ -1,0 +1,55 @@
+{
+  "node_id": 136,
+  "instance_slug": "delivery-poryos-lyon-n100-poi",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "115247.438999999999342804812840768136084079742431640625",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T16:24:39Z",
+  "license": null,
+  "provenance": "Florian Rascoussier (0nyr); https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/lyon/n=100/poryos-lyon-n100-poi/poryos-lyon-n100-poi.bks.MonoCost.json; ODbL-1.0",
+  "benchmark": {
+    "family": "delivery",
+    "version": "Poryos2026 r1",
+    "data": {
+      "authors": "Adrien Pichon, Florian Rascoussier, Romain Billot, Lina Fahed, Alexandru-Liviu Olteanu, Marc Sevaux and Christine Solnon",
+      "deposited_by": "ANR MAMUT",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/tree/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "archive_path": "CVRP/shortest/lyon/n=100/poryos-lyon-n100-poi/poryos-lyon-n100-poi.vrp.json",
+      "upstream_sha256": "aa7006aa55b22f1cee40565d4d89eebdeec83b5c1d5fb3cd88232b93b08682a7",
+      "sha256_canonical_json": "0a5ae3fdc9d7c875099fff71ebc2e7acc30b9a318dad2d07d1f5e708d5903c9e",
+      "changes": "Original node order, ENU coordinates, demands and shortest-road distance matrix converted to Solve JSON. Matrix entries retain their source binary64 values.",
+      "attribution": {
+        "name": "© OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      "revision": "73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "matrix_source": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/sidecars/lyon/n=100/poryos-lyon-n100-poi/poryos-lyon-n100-poi.distances-shortest.json.gz",
+      "matrix_sha256": "e54878808ccc7c671ee46e616c851ea05a2e6636aca33a52281f59ecd05ddf4e"
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "115247.438999999999342804812840768136084079742431640625",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/lyon/n=100/poryos-lyon-n100-poi/poryos-lyon-n100-poi.bks.MonoCost.json",
+      "evidence": [
+        "https://arxiv.org/abs/2607.23116v3",
+        "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/LICENSE"
+      ],
+      "verified_at": "2026-12-05",
+      "witness": {
+        "authors": "Florian Rascoussier (0nyr)",
+        "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/lyon/n=100/poryos-lyon-n100-poi/poryos-lyon-n100-poi.bks.MonoCost.json",
+        "license": "ODbL-1.0",
+        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "sha256_canonical_json": "3d71188f8707f2e8b3cac3f5ad843a2ecc31a5bbef9fd7126fdc410123db19b6",
+        "source_sha256": "f8614ae448d9af9083669549dcc74433db6de86e4e1e8e5c7db2d3273114dc1f"
+      },
+      "source_status": "incumbent-verified",
+      "manifest_sha256": "a826983c341e45532a49d05726e3172d64ea633c03d1101030c36e5a17954b26"
+    }
+  }
+}
