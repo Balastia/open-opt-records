@@ -17,3 +17,6 @@
 | packomania-csq-n20 | [#21](packomania-csq-n20/node_0021/) | `0.11111111111111107483852567967580953889358574484967` | @baseline |
 | packomania-csq-n30 | [#23](packomania-csq-n30/node_0023/) | `0.090909090909090828347416390897706151008605957031250` | @baseline |
 | packomania-csq-n250 | [#25](packomania-csq-n250/node_0025/) | `0.032258064516129003607147751608863472938537597656250` | @baseline |
+| jobshop-ft06 | [#35](jobshop-ft06/node_0035/) | `61` | @baseline |
+| delivery-grid-06 | [#37](delivery-grid-06/node_0037/) | `64` | @baseline |
+| jobshop-ta45 | [#39](jobshop-ta45/node_0039/) | `2524` | @baseline |

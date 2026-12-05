@@ -1,0 +1,96 @@
+{
+  "node_id": 34,
+  "instance_slug": "jobshop-ft06",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "68",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-05T10:37:25Z",
+  "license": null,
+  "provenance": "Balastia: earliest feasible start, ties by job index",
+  "benchmark": {
+    "family": "jobshop",
+    "file": "ft06.txt",
+    "version": "1.0.4",
+    "data": {
+      "authors": "H. Fisher and G. L. Thompson",
+      "original": "Probabilistic learning combinations of local job-shop scheduling rules, Industrial Scheduling (1963).",
+      "deposited_by": "Alexander Nasuta",
+      "url": "https://doi.org/10.5281/zenodo.15063451",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive": {
+        "url": "https://zenodo.org/records/15063451/files/jsp-instance-utils-main.zip",
+        "sha256": "c79e87ccc54bd94a567b960c009f20fa1ef0afe586330d3a1965ce5e67dcce97"
+      },
+      "archive_path": "jsp-instance-utils-main/resources/jsp_instances/standard/ft06.txt",
+      "upstream_sha256": "28af1490ea450c5c1720d257a82019a54f14dedceb74f0b36427bfa8baa6e9f9",
+      "sha256": "d237dd862b93cb8117c8f63d514aca53250f76844e2b6c2afb3882f2badb4da2",
+      "changes": "Whitespace normalized; machine numbers and operation durations unchanged."
+    },
+    "reference": {
+      "kind": "proven_optimum",
+      "score_exact": "55",
+      "url": "https://jsp-instance-utils.readthedocs.io/en/latest/",
+      "evidence": [
+        "Balastia reproduction with OR-Tools CP-SAT 9.15.6755: OPTIMAL; makespan and lower bound both 55.",
+        "https://scheduleopt.github.io/benchmarks/jsplib/"
+      ],
+      "verified_at": "2026-12-05",
+      "solution": {
+        "starts": [
+          [
+            5,
+            6,
+            16,
+            30,
+            42,
+            49
+          ],
+          [
+            0,
+            8,
+            13,
+            28,
+            38,
+            48
+          ],
+          [
+            0,
+            5,
+            9,
+            18,
+            27,
+            42
+          ],
+          [
+            8,
+            13,
+            22,
+            27,
+            30,
+            45
+          ],
+          [
+            13,
+            22,
+            25,
+            38,
+            48,
+            52
+          ],
+          [
+            13,
+            16,
+            19,
+            28,
+            38,
+            42
+          ]
+        ]
+      }
+    }
+  }
+}
