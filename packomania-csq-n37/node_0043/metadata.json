@@ -1,0 +1,13 @@
+{
+  "node_id": 43,
+  "instance_slug": "packomania-csq-n37",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "0.082023010809139964635470828319921889712849890540821",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "local_search",
+  "created_at": "2026-12-05T15:54:24Z",
+  "license": null,
+  "provenance": "Balastia: independent local optimization, no Packomania coordinates used"
+}
