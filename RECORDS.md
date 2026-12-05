@@ -20,3 +20,8 @@
 | jobshop-ft06 | [#35](jobshop-ft06/node_0035/) | `61` | @baseline |
 | delivery-grid-06 | [#37](delivery-grid-06/node_0037/) | `64` | @baseline |
 | jobshop-ta45 | [#39](jobshop-ta45/node_0039/) | `2524` | @baseline |
+| jobshop-ta32 | [#40](jobshop-ta32/node_0040/) | `1783` | @baseline |
+| jobshop-ta44 | [#41](jobshop-ta44/node_0041/) | `1978` | @baseline |
+| packomania-csq-n34 | [#42](packomania-csq-n34/node_0042/) | `0.085270344350499201345540952782941839883778569335972` | @baseline |
+| packomania-csq-n37 | [#43](packomania-csq-n37/node_0043/) | `0.082023010809139964635470828319921889712849890540821` | @baseline |
+| packomania-csq-n42 | [#44](packomania-csq-n42/node_0044/) | `0.077801502898127286810923880186183722583261097512544` | @baseline |
