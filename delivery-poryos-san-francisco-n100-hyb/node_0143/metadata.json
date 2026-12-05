@@ -1,0 +1,55 @@
+{
+  "node_id": 143,
+  "instance_slug": "delivery-poryos-san-francisco-n100-hyb",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "276001.3170000000018120545064448378980159759521484375",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T16:24:39Z",
+  "license": null,
+  "provenance": "Florian Rascoussier (0nyr); https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/san_francisco/n=100/poryos-san_francisco-n100-hyb/poryos-san_francisco-n100-hyb.bks.MonoCost.json; ODbL-1.0",
+  "benchmark": {
+    "family": "delivery",
+    "version": "Poryos2026 r1",
+    "data": {
+      "authors": "Adrien Pichon, Florian Rascoussier, Romain Billot, Lina Fahed, Alexandru-Liviu Olteanu, Marc Sevaux and Christine Solnon",
+      "deposited_by": "ANR MAMUT",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/tree/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "archive_path": "CVRP/shortest/san_francisco/n=100/poryos-san_francisco-n100-hyb/poryos-san_francisco-n100-hyb.vrp.json",
+      "upstream_sha256": "27a51570c6312e54080ee41f02a594184da7a84b3724508119ae3adf0b9024ad",
+      "sha256_canonical_json": "3d4e41bfa3b2685f4da59e2f6aab680177ef1a45108c9b319b2209573f68b516",
+      "changes": "Original node order, ENU coordinates, demands and shortest-road distance matrix converted to Solve JSON. Matrix entries retain their source binary64 values.",
+      "attribution": {
+        "name": "© OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      "revision": "73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "matrix_source": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/sidecars/san_francisco/n=100/poryos-san_francisco-n100-hyb/poryos-san_francisco-n100-hyb.distances-shortest.json.gz",
+      "matrix_sha256": "b87dd26628d0336891fd7291c026f66fa1ea9185e8cf8f799de9dbe454e1d011"
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "276001.3170000000018120545064448378980159759521484375",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/san_francisco/n=100/poryos-san_francisco-n100-hyb/poryos-san_francisco-n100-hyb.bks.MonoCost.json",
+      "evidence": [
+        "https://arxiv.org/abs/2607.23116v3",
+        "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/LICENSE"
+      ],
+      "verified_at": "2026-12-05",
+      "witness": {
+        "authors": "Florian Rascoussier (0nyr)",
+        "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/san_francisco/n=100/poryos-san_francisco-n100-hyb/poryos-san_francisco-n100-hyb.bks.MonoCost.json",
+        "license": "ODbL-1.0",
+        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "sha256_canonical_json": "883862bbaaf15178f6ceed07b369c434cfa0e5e943c25fa41055b4408cbb0a8a",
+        "source_sha256": "a32ad0cf8689a49246b9b9d7625d4ac916b8af803866dcfed27720cd13871a0b"
+      },
+      "source_status": "incumbent-verified",
+      "manifest_sha256": "656f1323df815438dd4a3608bbc7a4c81ff3b70649fa177360ee8d59896a3e1d"
+    }
+  }
+}
