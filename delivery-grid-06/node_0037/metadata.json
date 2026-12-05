@@ -1,0 +1,51 @@
+{
+  "node_id": 37,
+  "instance_slug": "delivery-grid-06",
+  "author": "baseline",
+  "parent_id": 36,
+  "lineage": [
+    36
+  ],
+  "score_exact": "64",
+  "gain_vs_parent_pct": 23.80952380952381,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-05T10:37:25Z",
+  "license": null,
+  "provenance": "Balastia: merge the two farthest customers on the same axis",
+  "benchmark": {
+    "family": "delivery",
+    "file": "grid-06.json",
+    "version": "1",
+    "data": {
+      "authors": "Balastia",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "synthetic": true,
+      "sha256": "c7dd73a0600cf567344d1287edd57d4371c13690f13ee8bf37b3826a0ac11440"
+    },
+    "reference": {
+      "kind": "proven_optimum",
+      "score_exact": "48",
+      "verified_at": "2026-12-05",
+      "evidence": [
+        "At most two customers per route. In decreasing order, the three largest route radii are at least 12, 8, and 4 (the 1st, 3rd, and 5th farthest customers). Each round trip costs at least twice its radius. The witness attains 2 × (12 + 8 + 4)."
+      ],
+      "solution": {
+        "routes": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    }
+  }
+}
