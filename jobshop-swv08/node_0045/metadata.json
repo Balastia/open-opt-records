@@ -1,0 +1,51 @@
+{
+  "node_id": 45,
+  "instance_slug": "jobshop-swv08",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "1751",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T16:10:51Z",
+  "license": null,
+  "provenance": "Murovec2015; https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/solutions.json; CC-BY-SA-4.0",
+  "benchmark": {
+    "family": "jobshop",
+    "version": "Nasuta 1.0.4 / ScheduleOpt 68e5de6",
+    "data": {
+      "authors": "Storer, Wu and Vaccari",
+      "deposited_by": "Alexander Nasuta",
+      "url": "https://doi.org/10.5281/zenodo.15063451",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_path": "jsp-instance-utils-main/resources/jsp_instances/standard/swv08.txt",
+      "upstream_sha256": "393c5a7e5e39b68bbd26beee6e67c8debab58cf4140aa8ea459bd872ed5bfc8a",
+      "archive_sha256": "c79e87ccc54bd94a567b960c009f20fa1ef0afe586330d3a1965ce5e67dcce97",
+      "sha256_canonical_json": "21c04d22ff46e4eca36cdc9d038558e45df83990742b92524ef01e5a21b38752",
+      "changes": "Processing times converted to the platform's job-major JSON format."
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "1751",
+      "lower_bound_exact": "1694",
+      "url": "https://jsplib.org/",
+      "bounds_snapshot": "https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/bks.json",
+      "bounds_sha256": "e5a561734eb352b37a42ef1ca82b36a14b83fed135d874ea58bdda70298782f0",
+      "evidence": [
+        "https://optimizizer.com/TA.php",
+        "https://optimizizer.com/DMU.php",
+        "https://optimizizer.com/Extra.php"
+      ],
+      "verified_at": "2026-12-05",
+      "witness": {
+        "authors": "Murovec2015",
+        "url": "https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/solutions.json",
+        "license": "CC-BY-SA-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sha256_canonical_json": "da92d704c25ca72b36a8b2d45ed4f38153d7a905eb9388d26625cf630ae43db6",
+        "source_sha256": "4d5135f63fc51b8bb831edfb87f2650e90af2efff94ab1b219ffecdb17069868"
+      }
+    }
+  }
+}
