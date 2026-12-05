@@ -1,0 +1,48 @@
+{
+  "node_id": 98,
+  "instance_slug": "flowshop-vfr60-20-6",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "4173",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T16:10:51Z",
+  "license": null,
+  "provenance": "Olivier Brunner / sources credited in v12; https://doi.org/10.5281/zenodo.23138276; CC-BY-4.0",
+  "benchmark": {
+    "family": "flowshop",
+    "version": "Gmys 2021 / Brunner v12 / Alejandro-Soto bounds",
+    "data": {
+      "authors": "Eva Vallada, Rubén Ruiz and José M. Framinan",
+      "deposited_by": "Jan Gmys",
+      "url": "https://doi.org/10.5281/zenodo.4542886",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_path": "TestSolutions/vrf/VFR60_20_6_Gap.txt",
+      "upstream_sha256": "38a001146e5acb1d19729b9145e65d1cc106e79a0f3909934986b21c2b7fb3c6",
+      "archive_sha256": "102b6120c765a48360185a1397aaab8ee0eff1176e655e6155081c1f3ecd7f83",
+      "sha256_canonical_json": "e51e9dd9bcfcd5c3b5bc10f8c6049a6f165e474057ed15b606a89e1d8c976c0d",
+      "changes": "Processing times converted to the platform's job-major JSON format."
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "4173",
+      "lower_bound_exact": "3918",
+      "url": "https://doi.org/10.5281/zenodo.23138276",
+      "bounds_snapshot": "https://doi.org/10.5281/zenodo.20617305",
+      "bounds_sha256": "2fb559c4abf45a5327b380da2f67bfa34b753550e14bc0925cad5ba6902fd3b8",
+      "evidence": [
+        "https://doi.org/10.5281/zenodo.20617305"
+      ],
+      "verified_at": "2026-12-05",
+      "witness": {
+        "authors": "Olivier Brunner / sources credited in v12",
+        "url": "https://doi.org/10.5281/zenodo.23138276",
+        "license": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "sha256_canonical_json": "a935cd9fe47298058a1bc21fafb473ac15f8431e766bafcb1bb8abaee9658219"
+      }
+    }
+  }
+}
