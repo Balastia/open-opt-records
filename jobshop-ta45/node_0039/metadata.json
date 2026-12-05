@@ -1,0 +1,46 @@
+{
+  "node_id": 39,
+  "instance_slug": "jobshop-ta45",
+  "author": "baseline",
+  "parent_id": 38,
+  "lineage": [
+    38
+  ],
+  "score_exact": "2524",
+  "gain_vs_parent_pct": 14.032697547683924,
+  "method_tag": "greedy_constructive",
+  "created_at": "2026-12-05T10:37:25Z",
+  "license": null,
+  "provenance": "Balastia: earliest feasible start, ties by most remaining work",
+  "benchmark": {
+    "family": "jobshop",
+    "file": "ta45.txt",
+    "version": "1.0.4",
+    "data": {
+      "authors": "Éric Taillard",
+      "original": "Benchmarks for basic scheduling problems, EJOR 64(2) (1993).",
+      "deposited_by": "Alexander Nasuta",
+      "url": "https://doi.org/10.5281/zenodo.15063451",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive": {
+        "url": "https://zenodo.org/records/15063451/files/jsp-instance-utils-main.zip",
+        "sha256": "c79e87ccc54bd94a567b960c009f20fa1ef0afe586330d3a1965ce5e67dcce97"
+      },
+      "archive_path": "jsp-instance-utils-main/resources/jsp_instances/standard/ta45.txt",
+      "upstream_sha256": "200c0864d74047e348354b9a4ee838e30f2e3c191c873a09616be6598328eef4",
+      "sha256": "656577ccade847ac61198df39c468a60b83d077adf2dff3e78df3f22225ce32c",
+      "changes": "Whitespace normalized; machine numbers and operation durations unchanged."
+    },
+    "reference": {
+      "kind": "proven_optimum",
+      "score_exact": "1997",
+      "url": "https://arxiv.org/html/2504.16106v1",
+      "evidence": [
+        "Published machine orders, Table 11: all 600 operations and 20 machine end times independently checked.",
+        "https://optimizizer.com/TA.php (lower bound 1997; feasible score 1997)"
+      ],
+      "verified_at": "2026-12-05"
+    }
+  }
+}
