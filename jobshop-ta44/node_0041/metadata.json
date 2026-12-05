@@ -1,0 +1,54 @@
+{
+  "node_id": 41,
+  "instance_slug": "jobshop-ta44",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "1978",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T15:54:24Z",
+  "license": null,
+  "provenance": "LLG2026 (HUSTLLG2026 in Optimizizer); compiled by ScheduleOpt; https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/solutions.json; CC-BY-SA-4.0",
+  "benchmark": {
+    "family": "jobshop",
+    "file": "ta44.txt",
+    "version": "1.0.4",
+    "data": {
+      "authors": "Éric Taillard",
+      "original": "Benchmarks for basic scheduling problems, EJOR 64(2) (1993).",
+      "deposited_by": "Alexander Nasuta",
+      "url": "https://doi.org/10.5281/zenodo.15063451",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive": {
+        "url": "https://zenodo.org/records/15063451/files/jsp-instance-utils-main.zip",
+        "sha256": "c79e87ccc54bd94a567b960c009f20fa1ef0afe586330d3a1965ce5e67dcce97"
+      },
+      "archive_path": "jsp-instance-utils-main/resources/jsp_instances/standard/ta44.txt",
+      "upstream_sha256": "df466455d5fdf6dfdb3ad458e3b713198e7e2d6aec0902b25df2731e5056792c",
+      "sha256": "347826f11564e7c3644c455335802569a2ec92acaf8aecf6bd1d07b462dbdf29",
+      "changes": "Whitespace normalized; machine numbers and operation durations unchanged."
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "1978",
+      "url": "https://jsplib.org/",
+      "evidence": [
+        "https://optimizizer.com/TA.php"
+      ],
+      "verified_at": "2026-12-05",
+      "lower_bound_exact": "1961",
+      "bounds_snapshot": "https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/bks.json",
+      "witness": {
+        "file": "ta44.order.json",
+        "sha256": "9075715ebf65d40a273f9de6decd2a7b05ae36ee6f15c0b9c603d5fd14f90826",
+        "authors": "LLG2026 (HUSTLLG2026 in Optimizizer); compiled by ScheduleOpt",
+        "url": "https://github.com/ScheduleOpt/benchmarks/blob/68e5de6ecf1627425f3e3cbf896341aa053c4846/jobshop/solutions/solutions.json",
+        "license": "CC-BY-SA-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "Extracted the named instance's machine orders and reconstructed earliest start times."
+      }
+    }
+  }
+}
