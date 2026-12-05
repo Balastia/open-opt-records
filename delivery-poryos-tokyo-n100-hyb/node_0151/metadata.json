@@ -1,0 +1,55 @@
+{
+  "node_id": 151,
+  "instance_slug": "delivery-poryos-tokyo-n100-hyb",
+  "author": "baseline",
+  "parent_id": null,
+  "lineage": [],
+  "score_exact": "263135.70899999999784313331474550068378448486328125",
+  "gain_vs_parent_pct": 0.0,
+  "method_tag": "other",
+  "created_at": "2026-12-05T16:24:39Z",
+  "license": null,
+  "provenance": "Florian Rascoussier (0nyr); https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/tokyo/n=100/poryos-tokyo-n100-hyb/poryos-tokyo-n100-hyb.bks.MonoCost.json; ODbL-1.0",
+  "benchmark": {
+    "family": "delivery",
+    "version": "Poryos2026 r1",
+    "data": {
+      "authors": "Adrien Pichon, Florian Rascoussier, Romain Billot, Lina Fahed, Alexandru-Liviu Olteanu, Marc Sevaux and Christine Solnon",
+      "deposited_by": "ANR MAMUT",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/tree/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "archive_path": "CVRP/shortest/tokyo/n=100/poryos-tokyo-n100-hyb/poryos-tokyo-n100-hyb.vrp.json",
+      "upstream_sha256": "0d87f3c1842ee98b5f8da00ef9e151eefc6e14a79232ab8e972a4b297609dfe9",
+      "sha256_canonical_json": "f29810dca54658d2c13b0174f5542f2b8f3762f32f6fc31beedc22c49ba0d77f",
+      "changes": "Original node order, ENU coordinates, demands and shortest-road distance matrix converted to Solve JSON. Matrix entries retain their source binary64 values.",
+      "attribution": {
+        "name": "© OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      "revision": "73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce",
+      "matrix_source": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/sidecars/tokyo/n=100/poryos-tokyo-n100-hyb/poryos-tokyo-n100-hyb.distances-shortest.json.gz",
+      "matrix_sha256": "1e4e95f611f6bfc5c2dcc4e385eb7543d0b972e73b9f240c43ac4a71157dd9d1"
+    },
+    "reference": {
+      "kind": "external_reference",
+      "score_exact": "263135.70899999999784313331474550068378448486328125",
+      "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/tokyo/n=100/poryos-tokyo-n100-hyb/poryos-tokyo-n100-hyb.bks.MonoCost.json",
+      "evidence": [
+        "https://arxiv.org/abs/2607.23116v3",
+        "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/LICENSE"
+      ],
+      "verified_at": "2026-12-05",
+      "witness": {
+        "authors": "Florian Rascoussier (0nyr)",
+        "url": "https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/blob/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce/CVRP/shortest/tokyo/n=100/poryos-tokyo-n100-hyb/poryos-tokyo-n100-hyb.bks.MonoCost.json",
+        "license": "ODbL-1.0",
+        "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "sha256_canonical_json": "7f3b9eacec6a62267ff733c1bfdc88fd1ab27f674eb09fbccda1e37a207cc48a",
+        "source_sha256": "b48b2619c74886e61a42968cafefecc8368acdaf135ca5ef03f1228b673cff08"
+      },
+      "source_status": "incumbent-verified",
+      "manifest_sha256": "ac9c6eee6222105ae677d487b9664c61adf59cb2e159265c7d2648b95ae00496"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+© OpenStreetMap contributors: https://www.openstreetmap.org/copyright
+Adrien Pichon, Florian Rascoussier, Romain Billot, Lina Fahed, Alexandru-Liviu Olteanu, Marc Sevaux and Christine Solnon · Poryos2026: https://github.com/ANR-MAMUT/MAMUT-routing-Poryos2026/tree/73638311c9f88e17ebad67b2d6b47bc2a6f7b0ce
+ODbL-1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Original node order, ENU coordinates, demands and shortest-road distance matrix converted to Solve JSON. Matrix entries retain their source binary64 values.
